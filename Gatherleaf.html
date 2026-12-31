@@ -1,0 +1,268 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; frame-src 'self' blob:; img-src data:; connect-src 'none'; base-uri 'none'"><title>Gatherleaf | Edition desk</title><style>:root{font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;--ink:#182b22;--faint:#506151;--green:#1b513a;--line:#bdc7b7;--paper:#fffdf5;--wash:#ecf0e6;--mark:#cced86;--red:#8f382a;color:var(--ink);background:#e5ebe0}
+*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:#fbfcf7;border:1px solid #83937d;border-radius:2px;padding:.39rem .72rem;font-weight:550}button:hover{background:#e2eacb}button:disabled{color:#6d746a;background:#f0f1eb;cursor:not-allowed}button.primary{background:var(--green);border-color:var(--green);color:white}button.primary:hover{background:#103c2b}button.link{border:0;background:none;text-decoration:underline;padding:.2rem;color:var(--green)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #ac4a09;outline-offset:3px}button,span,dd,div,li,h1,h2,h3,label,p{overflow-wrap:anywhere}input,textarea,select{max-width:100%;border:1px solid #8f9c88;background:white;padding:.45rem}label{font-weight:620;display:block;margin:.7rem 0 .2rem}input[type=text],textarea{width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal}h1{font-size:clamp(2rem,4vw,3.65rem);letter-spacing:-.05em}h2{font-size:clamp(1.6rem,3vw,2.6rem);letter-spacing:-.04em}h3{font-size:1.08rem}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:.5rem;z-index:10;background:white}.mast,.bookhead,.modes,#notice,main,footer{padding-inline:clamp(1rem,4.8vw,6rem)}.mast{display:flex;align-items:center;gap:1rem;background:#183d2e;color:white;padding-block:.55rem}.wordmark{font-family:Georgia,serif;letter-spacing:-.04em;font-weight:bold;font-size:1.55rem}.mark{display:inline-block;line-height:1.2;color:var(--mark);border-block:1px solid var(--mark);margin-right:.23rem}.strap,.eyebrow,.folio,.ledger,footer,code,.state,.refline{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.strap,.eyebrow,.folio{letter-spacing:.1em;font-size:.72rem;font-weight:bold}.strap{color:#e1eccf}.mast button{margin-left:auto;background:transparent;color:white;border-color:#96afa0}.mast button:focus-visible{outline-color:var(--mark)}.bookhead{display:flex;align-items:end;justify-content:space-between;gap:1rem;padding-block:1.8rem 1.25rem;background:#edf0e4}.eyebrow{color:#4c5b43}.ledger{display:grid;text-align:right;font-size:.76rem;min-width:12rem;color:#455546}.modes{display:flex;border-block:1px solid #a7b39f;background:#edf0e4;gap:.1rem}.modes button{background:transparent;border:none;border-bottom:3px solid transparent;padding:.65rem 1rem;border-radius:0}.modes button[aria-current=page]{border-color:#2e633f;background:#d8e4c9}.modes button:hover{background:#dfe7d4}#notice:not(:empty){background:#fff2c5;border-bottom:1px solid #aa9241;padding-block:.55rem}#notice.error{background:#fce5d9;color:#702e20}main{margin:auto;padding-block:1.5rem 2rem;max-width:1700px;min-height:54vh}.spread{display:grid;grid-template-columns:minmax(14rem,22rem) minmax(0,1fr);gap:clamp(1rem,3vw,3.5rem);align-items:start}.rail{border-top:3px solid #3a5c45;min-width:0}.railhead,.rowtools,.inline,.dialog-head,.sectionhead{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}.railhead,.sectionhead,.dialog-head{justify-content:space-between}.railhead{padding:.7rem 0}.rail ol{list-style:none;padding:0;margin:0}.rail li{border-top:1px solid #b7c2b0}.pick{border:0;border-left:3px solid transparent;padding:.7rem .6rem;display:flex;text-align:left;align-items:start;gap:.7rem;width:100%;background:transparent;border-radius:0}.pick[aria-current=true]{background:#d7e1c9;border-left-color:var(--green)}.num{color:#425344;font-family:ui-monospace,monospace;min-width:2ch}.pick small,.refline,.muted{display:block;color:var(--faint);font-size:.85rem;font-weight:400}.paper{background:var(--paper);border:1px solid #a6b39d;box-shadow:3px 3px 0 #ced7c6;padding:clamp(1rem,3.5vw,3.3rem);min-width:0}.paper hr{border:0;border-top:1px solid var(--line);margin:1.25rem 0}.folio{color:var(--green);display:block;margin-bottom:.65rem}.reading{font:1.08rem/1.7 Georgia,serif;white-space:pre-wrap;max-width:76ch;margin:1rem 0}.state{font-size:.71rem;text-transform:uppercase;white-space:normal;display:inline;font-weight:700}.state.changed,.state.missing,.alert{color:#873826}.state.pinned{color:#5b531e}.rowtools{margin-top:1.1rem}.hint{margin:.6rem 0;color:var(--faint)}.note,.itemline{display:flex;align-items:baseline;gap:.6rem;border-bottom:1px solid var(--line);padding:.65rem 0}.note input{flex:none}.note label{margin:0}.done{text-decoration:line-through;color:var(--faint)}.itemline{justify-content:space-between}.itemline>.text{flex:1}.diff{font: .88rem/1.5 ui-monospace,monospace;margin:1rem 0}.diff div{white-space:pre-wrap;padding:.25rem .6rem;border-left:3px solid #bac2b4}.diff .add{background:#e2efd8;border-color:#458348}.diff .remove{background:#f9e8df;border-color:#b96c50}.diff .same{color:#4a594e}.reviewtitle{margin-top:1.1rem}.empty{padding-block:1.5rem}.filehelp{font-size:.87rem;color:var(--faint)}.controls{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.controls>*{max-width:100%}.proof{width:100%;height:53vh;background:white;border:1px solid var(--line);margin-top:1rem}dialog{padding:1.2rem;border:1px solid #556657;background:var(--paper);color:var(--ink);width:min(35rem,94vw);max-height:88vh}dialog::backdrop{background:#152b2688}.dialog-head{border-bottom:1px solid var(--line);padding-bottom:.6rem;margin-bottom:1rem}footer{display:flex;justify-content:space-between;gap:1rem;padding-block:1rem;border-top:1px solid #a8b59e;font-size:.76rem;color:#3a513f}#workspace:focus:not(:focus-visible){outline:none}fieldset{margin:.8rem 0;border:1px solid var(--line);min-width:0}.indexline{border-bottom:1px solid var(--line);padding:.55rem 0}
+@media(max-width:760px){.spread{grid-template-columns:1fr}.rail ol{max-height:14rem;overflow:auto}.rail ol .pick:focus-visible{outline-offset:-3px}.bookhead{display:block}.ledger{text-align:left;margin-top:.5rem;min-width:0}.strap{display:none}.modes{display:grid;grid-template-columns:1fr 1fr}.modes button{text-align:left;padding:.5rem}.paper{padding:1.05rem}.pick{padding:.45rem}.bookhead{padding-block:1rem}.proof{height:50vh}.controls button{white-space:normal}footer{flex-wrap:wrap}}
+@media print{.mast,.bookhead,.modes,#notice,.rail,footer,.rowtools{display:none}main,.paper{padding:0;box-shadow:none;border:none}.spread{display:block}}
+
+.reading{white-space:normal}.reading p,.reading ul,.reading pre{margin:.75rem 0}.reading h3{font-family:Georgia,serif;font-size:1.2rem}.reading a{color:#1b573c;text-decoration-thickness:.09em;text-underline-offset:.16em}.reading pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eef0e5;padding:.7rem}.reading .unresolved{color:#973b24;text-decoration:underline dotted}.reading li{padding-left:.25rem}
+</style></head><body>
+<a class="skip" href="#workspace">Skip to work surface</a>
+<header class="mast"><div class="wordmark"><span class="mark" aria-hidden="true">≡</span> Gatherleaf</div><div class="strap">LOCAL EDITION DESK</div><button id="files" aria-haspopup="dialog">Workspace files</button></header>
+<section class="bookhead"><div><span class="eyebrow" id="eyebrow">WORKING EDITION</span><h1 id="title">Opening your edition…</h1></div><div class="ledger"><span id="summary"></span><span id="saveState" role="status"></span></div></section>
+<nav class="modes" aria-label="Workbench"><button id="outlineTab">01 &nbsp; Assemble</button><button id="sourcesTab">02 &nbsp; Sources</button><button id="reviewTab">03 &nbsp; Review</button><button id="exportTab">04 &nbsp; Output</button></nav>
+<div id="notice" role="status" aria-live="polite"></div><main id="workspace" tabindex="-1"></main>
+<footer><span>Gatherleaf / 1.0</span><span>Local files only · no account</span></footer>
+<dialog id="dialog" aria-labelledby="dialogTitle"><form method="dialog" class="dialog-head"><strong id="dialogTitle">Workspace files</strong><button aria-label="Close dialog">Close</button></form><div id="dialogBody"></div></dialog>
+<script>/* Gatherleaf | MIT. Browser global + Node/CommonJS; no dependencies. */
+(function (root, make) {
+  const api = make();
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.Gatherleaf = api;
+})(globalThis, function () {
+  "use strict";
+  const FORMAT = "gatherleaf/1";
+  const KEY = /^[a-z0-9][a-z0-9-]{0,63}$/;
+  const limits = { chars: 1_000_000, sourceCount: 128, blocks: 4000, bytes: 12 * 1024 * 1024, notes: 250 };
+  const fail = m => { throw Error(m); };
+  const must = (condition, msg) => condition || fail(msg);
+  const str = (s,n) => typeof s === "string" && s.length <= n;
+  const text = (s,n,label) => must(str(s,n) && s.trim().length && !s.includes("\u0000"), "Invalid " + label + ".");
+  function label(s,n,name){text(s,n,name);must(!/[\x00-\x1f\x7f\u2028\u2029]/.test(s),"Invalid "+name+": use a single line.");}
+  const id = (s,label) => must(typeof s === "string" && KEY.test(s),"Invalid " + label + ": use 1–64 lowercase letters, digits or hyphens.");
+  const eq = (a,b) => a && b && a.title === b.title && a.body === b.body;
+  const ref = row => row.source + "/" + row.key;
+  const slug = name => String(name).normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,64).replace(/-$/,"");
+  function workspace(title) { label(title,180,"workspace title"); return {format:FORMAT,title:title.trim(),sources:[],outline:[]}; }
+  function checkBlock(b) { must(b && typeof b === "object","Invalid section."); label(b.title,300,"section title"); must(str(b.body,limits.chars) && !b.body.includes("\u0000"),"Invalid section text."); }
+  function sourceShape(s) { id(s.id,"source key"); label(s.name,255,"source name"); must([0,1,2,3].includes(s.level),"Invalid heading level."); must(Array.isArray(s.sections) && s.sections.length && s.sections.length<=limits.blocks,"Invalid source sections."); const keys=new Set(); for(const b of s.sections){id(b.key,"section key");checkBlock(b);must(!keys.has(b.key),"Repeated section key: "+b.key);keys.add(b.key);} }
+  function validate(w) {
+    must(w && w.format===FORMAT,"Not a Gatherleaf v1 workspace.");label(w.title,180,"workspace title");
+    must(Array.isArray(w.sources)&&w.sources.length<=limits.sourceCount && Array.isArray(w.outline)&&w.outline.length<=limits.blocks,"Invalid workspace size.");
+    must(JSON.stringify(w).length<=limits.bytes,"Workspace exceeds the 12M-character limit.");
+    const sources=new Set(), used=new Set(); for(const s of w.sources){sourceShape(s);must(!sources.has(s.id),"Repeated source: "+s.id);sources.add(s.id);}
+    for(const r of w.outline){id(r.key,"section key"); must(sources.has(r.source),"Outline refers to unknown source.");must(!used.has(ref(r)),"Repeated outline section."); used.add(ref(r));
+      checkBlock(r.accepted);must(typeof r.frozen==="boolean","Invalid snapshot state.");must(Array.isArray(r.notes)&&r.notes.length<=limits.notes,"Invalid review notes.");
+      for(const n of r.notes){text(n.text,2000,"note");must(typeof n.done==="boolean","Invalid note state.");}
+    }return w;
+  }
+  const normalize = s => s.replace(/^\uFEFF/,"").replace(/\r\n?/g,"\n");
+  function fenceStart(line){const m=line.match(/^ {0,3}(\x60{3,}|~{3,})(.*)$/);return m && !(m[1][0]==="\x60" && m[2].includes("\x60"))?{ch:m[1][0],len:m[1].length}:null;}
+  const fenceEnd=(line, f)=>new RegExp("^ {0,3}"+f.ch+"{"+f.len+",}\\s*$").test(line);
+  const trimBlank=s=>s.replace(/^(?:[ \t]*\n)+|(?:\n[ \t]*)+$/g,"");
+  function parseSource(name, raw, level=2) {
+    label(name,255,"source name"); must(typeof raw==="string" && raw.length<=limits.chars && !raw.includes("\u0000"),"Use a UTF-8 text source under 1M characters.");
+    must([0,1,2,3].includes(level),"Choose whole file, H1, H2 or H3.");
+    const input=normalize(raw);must(input.trim(),"The source is empty.");
+    const fallback=name.replace(/\.(md|markdown|txt)$/i,"") || "Untitled";
+    if (!level) return [{key:"document",title:fallback,body:trimBlank(input)}];
+    const sections=[], keys=new Set();let active=null, lines=[],fence=null;
+    function emit(){const body=trimBlank(lines.join("\n"));if(active || body){let b=active||{key:"preamble",title:fallback};id(b.key,"section key");label(b.title,300,"section title"); must(!keys.has(b.key),"Repeated heading key '"+b.key+"'. Add unique {#keys} to the headings.");keys.add(b.key);sections.push({...b,body});}lines=[];}
+    const pattern=new RegExp("^ {0,3}#{"+level+"}[ \\t]+(.+?)\\s*$");
+    for(const line of input.split("\n")){
+      if(fence){lines.push(line);if(fenceEnd(line,fence))fence=null;continue;}
+      if((fence=fenceStart(line))){lines.push(line);continue;}
+      const mat=line.match(pattern); if(!mat){lines.push(line);continue;}
+      emit();const h=mat[1].replace(/\s+#+\s*$/,"").trim();const ex=h.match(/^(.*?)\s+\{#([^}]+)\}\s*$/);const t=ex?ex[1].trim():h;const k=ex?ex[2]:slug(t);
+      if(!k)fail("Heading needs an explicit {#key}: "+t); active={key:k,title:t};
+    }emit();must(sections.length<=limits.blocks,"Too many sections.");return sections;
+  }
+  function current(w,r){return w.sources.find(s=>s.id===r.source)?.sections.find(b=>b.key===r.key);}
+  function state(w,r){if(r.frozen)return "pinned";const c=current(w,r);return !c?"missing":eq(r.accepted,c)?"current":"changed";}
+  function row(w,target){return w.outline.find(r=>ref(r)===target)||fail("Section is not in the outline: "+target);}
+  function src(w,sid){return w.sources.find(s=>s.id===sid)||fail("Unknown source: "+sid);}
+  function apply(w, command) {
+    const o=validate(JSON.parse(JSON.stringify(w)));const a=command;
+    switch(a.type){
+      case "title":label(a.value,180,"workspace title");o.title=a.value.trim();break;
+      case "import":{id(a.id,"source key");must(!o.sources.some(s=>s.id===a.id),"Source key already exists. Use refresh instead.");
+        o.sources.push({id:a.id,name:a.name,level:a.level,sections:parseSource(a.name,a.raw,a.level)});break;}
+      case "refresh":{const s=src(o,a.id);s.sections=parseSource(s.name,a.raw,s.level);break;}
+      case "add":{const s=src(o,a.id);const keys=a.keys;must(Array.isArray(keys)&&keys.length,"Select one or more source sections.");
+        for(const key of keys){const b=s.sections.find(v=>v.key===key)||fail("Unknown source section: "+key);must(!o.outline.some(r=>r.source===a.id && r.key===key),"Section already in outline: "+key); o.outline.push({source:s.id,key,accepted:{title:b.title,body:b.body},frozen:false,notes:[]});}break;}
+      case "accept":{const r=row(o,a.ref),b=current(o,r)||fail("Section no longer exists in the source.");r.accepted={title:b.title,body:b.body};r.frozen=false;break;}
+      case "pin":row(o,a.ref).frozen=true;break;
+      case "unpin":row(o,a.ref).frozen=false;break;
+      case "remove":{const r=row(o,a.ref);o.outline.splice(o.outline.indexOf(r),1);break;}
+      case "move":{const r=row(o,a.ref);must(Number.isInteger(a.to)&&a.to>=0&&a.to<o.outline.length,"Destination outside outline.");o.outline.splice(o.outline.indexOf(r),1);o.outline.splice(a.to,0,r);break;}
+      case "note":text(a.text,2000,"note");row(o,a.ref).notes.push({text:a.text.trim(),done:false});break;
+      case "toggle":{const r=row(o,a.ref);must(Number.isInteger(a.index)&&r.notes[a.index],"Unknown note.");r.notes[a.index].done=!r.notes[a.index].done;break;}
+      default:fail("Unknown operation.");
+    }return validate(o);
+  }
+  const token=/\[\[([a-z0-9][a-z0-9-]{0,63}\/[a-z0-9][a-z0-9-]{0,63})\]\]/g;
+  function segments(line,plain,code){return line.split(/(\x60[^\x60]*\x60)/g).map((part,i)=>i%2?code(part.slice(1,-1)):plain(part)).join("");}
+  function refs(body){const out=[];let fence=null;for(const line of body.split("\n")){if(fence){if(fenceEnd(line,fence))fence=null;continue;}if((fence=fenceStart(line)))continue;
+    segments(line,p=>{for(const m of p.matchAll(token))out.push(m[1]);return "";},()=>"");}return out;}
+  function assess(w){
+    const known=new Set(w.outline.map(ref)), issues=[];if(!w.outline.length)issues.push({type:"empty",ref:null,message:"Add a source section to the outline."});
+    w.outline.forEach((r,i)=>{const s=state(w,r);if(s==="changed"||s==="missing")issues.push({ref:ref(r),type:s,message:s==="changed"?"Review the new source text.":"Source section missing: pin its accepted text or remove it."});
+      for(const k of new Set(refs(r.accepted.body)))if(!known.has(k))issues.push({ref:ref(r),type:"link",message:"Target not in outline: "+k});
+      r.notes.forEach(n=>{if(!n.done)issues.push({ref:ref(r),type:"note",message:n.text});});});return issues;
+  }
+  function diff(a,b){
+    if(a===b)return [];const x=a.split("\n"),y=b.split("\n");let start=0,end=0;
+    while(start<x.length&&start<y.length&&x[start]===y[start])start++;
+    while(end<x.length-start&&end<y.length-start&&x[x.length-1-end]===y[y.length-1-end])end++;
+    const A=x.slice(start,x.length-end),B=y.slice(start,y.length-end),out=[];const push=(op,line)=>out.push({op,line});
+    x.slice(0,start).forEach(l=>push("same",l));
+    if(A.length*B.length>300000){A.forEach(l=>push("remove",l));B.forEach(l=>push("add",l));}
+    else{const rows=Array.from({length:A.length+1},()=>new Uint32Array(B.length+1));for(let i=A.length-1;i>=0;i--)for(let j=B.length-1;j>=0;j--)rows[i][j]=A[i]===B[j]?1+rows[i+1][j+1]:Math.max(rows[i+1][j],rows[i][j+1]);
+      let i=0,j=0;while(i<A.length||j<B.length){if(i<A.length&&j<B.length&&A[i]===B[j]){push("same",A[i++]);j++;}else if(j===B.length||(i<A.length&&rows[i+1][j]>=rows[i][j+1]))push("remove",A[i++]);else push("add",B[j++]);}}
+    if(end)x.slice(-end).forEach(l=>push("same",l));return out;
+  }
+  const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  const anchor=k=>"gl-"+k.replace("/","_");
+  function formatBody(body,index,mode){
+    const out=[];let fence=null,paragraph=[],list=false;
+    function inline(s){return segments(s,p=>(mode==="html"?esc(p):p).replace(token,(full,k)=>{const t=index.get(k);if(!t)return mode==="html"?'<span class="unresolved">'+esc(full)+'</span>':full;return mode==="html"?'<a href="#'+anchor(k)+'">§ '+t.n+' · '+esc(t.title)+'</a>':'[§ '+t.n+'](#'+anchor(k)+')';}),c=>mode==="html"?"<code>"+esc(c)+"</code>":"\x60"+c+"\x60");}
+    function flush(){if(paragraph.length){out.push("<p>"+paragraph.map(inline).join("<br>")+"</p>");paragraph=[];}if(list){out.push("</ul>");list=false;}}
+    for(const l of body.split("\n")){
+      if(fence){if(fenceEnd(l,fence)){fence=null;out.push(mode==="html"?"</code></pre>":l);}else out.push(mode==="html"?esc(l)+"\n":l);continue;}
+      if((fence=fenceStart(l))){if(mode==="html"){flush();out.push("<pre><code>");}else out.push(l);continue;}
+      if(mode==="md"){out.push(inline(l.replace(/^( {0,3})(#{1,6})([ \t]+)/,(_,sp,h,ws)=>sp+"#".repeat(Math.max(3,h.length))+ws)));continue;}
+      const hd=l.match(/^ {0,3}#{1,6}[ \t]+(.+)$/),li=l.match(/^[-*] (.+)$/);
+      if(!l.trim())flush();else if(hd){flush();out.push("<h3>"+inline(hd[1])+"</h3>");}
+      else if(li){if(!list){flush();out.push("<ul>");list=true;}out.push("<li>"+inline(li[1])+"</li>");}
+      else{if(list)flush();paragraph.push(l);}
+    }if(mode==="html"){if(fence)out.push("</code></pre>");flush();}else if(fence){out.push(fence.ch.repeat(fence.len));}return out.join(mode==="html"?"":"\n");
+  }
+  function sectionHTML(w,r){const idx=new Map(w.outline.map((v,i)=>[ref(v),{n:i+1,title:v.accepted.title}]));return formatBody(r.accepted.body,idx,"html");}
+  const printCSS=':root{color:#172923;background:#fff;font:17px/1.63 Georgia,serif}body{margin:4rem auto;max-width:50rem;padding:0 clamp(1rem,5vw,4rem);overflow-wrap:anywhere}header{border-bottom:3px double #43584b}h1,h2,h3{line-height:1.22}h1{font-size:2.5rem}h2{margin:2.6rem 0 .5rem}nav,small{font:14px/1.65 system-ui,sans-serif}a{color:#19583c}pre{white-space:pre-wrap;background:#f1f3ef;padding:1rem}code{font-size:.9em}.unresolved{color:#9b3428}@media print{@page{margin:20mm}body{max-width:none;margin:0;padding:0}h2,h3{break-after:avoid}pre{white-space:pre-wrap}a{color:inherit}}';
+  function render(w,mode="html",draft=false){
+    validate(w);must(["html","md"].includes(mode),"Unknown output format.");const problems=assess(w);if(!draft&&problems.length)fail("Export blocked: "+problems.length+" review item(s). "+problems[0].message);
+    const idx=new Map(w.outline.map((r,i)=>[ref(r),{n:i+1,title:r.accepted.title}]));
+    if(mode==="md")return "# "+w.title+"\n\n"+w.outline.map((r,i)=>'<a id="'+anchor(ref(r))+'"></a>\n\n## '+(i+1)+". "+r.accepted.title+"\n\n"+formatBody(r.accepted.body,idx,"md")).join("\n\n")+"\n";
+    return '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; style-src &#39;unsafe-inline&#39;"><title>'+esc(w.title)+'</title><style>'+printCSS+'</style><body><header><small>'+(draft?'REVIEW PROOF · NOT A FINAL EDITION':'COMPILED EDITION')+'</small><h1>'+esc(w.title)+'</h1></header><nav aria-label="Contents"><ol>'+w.outline.map(r=>'<li><a href="#'+anchor(ref(r))+'">'+esc(r.accepted.title)+'</a></li>').join("")+'</ol></nav><main>'+w.outline.map((r,i)=>'<section id="'+anchor(ref(r))+'"><h2>'+(i+1)+'. '+esc(r.accepted.title)+'</h2>'+formatBody(r.accepted.body,idx,"html")+'</section>').join("")+'</main></body></html>';
+  }
+  return {FORMAT,limits,workspace,validate,parseSource,apply,assess,diff,render,ref,src,row,current,state,slug,esc,anchor,sectionHTML};
+});
+</script><script>(function(root,fn){if(typeof module==="object" && module.exports)module.exports=fn;else root.gatherleafDemo=fn;})(globalThis,function(G){
+  let w=G.workspace("First-week field guide");
+  const set=a=>{w=G.apply(w,a);};
+  set({type:"import",id:"team",name:"working-agreement.md",level:2,raw:"## Start here {#start}\nYour first week is for learning how the team works. Pick one small task, find a reviewer, and ship it together.\n\n- Pair with the person on support rotation.\n- Keep a short record of the decisions you make.\n- See [[release/checklist]] before handing work over.\n\n## Ask for a review {#review}\nSend a short summary and ask a reviewer to look at the complete change."});
+  set({type:"import",id:"release",name:"release-practice.md",level:2,raw:"## Before handoff {#checklist}\nRun the checks from a clean checkout. Include the observed result and anything you could not verify.\n\n- Rebuild the sample.\n- Open it as a new user.\n- Hand the reviewer the exact artifact.\n\n## Backout {#backout}\nKeep the previous known-good package until the replacement passes a clean install."});
+  set({type:"add",id:"team",keys:["start","review"]});set({type:"add",id:"release",keys:["checklist"]});
+  set({type:"refresh",id:"team",raw:"## Start here {#start}\nYour first week is for learning how the team works. Pick one small task, find a reviewer, and ship it together.\n\n- Pair with the person on support rotation.\n- Keep a short record of the decisions you make.\n- See [[release/checklist]] before handing work over.\n\n## Ask for a review {#review}\nSend a short summary with the checks you ran. Ask the reviewer to try the same workflow from a clean checkout."});
+  set({type:"note",ref:"team/review",text:"Confirm that the review instructions match the new handoff practice."});
+  return w;
+});
+</script><script>(function(){
+"use strict";
+const G=Gatherleaf,e=G.esc, $=id=>document.getElementById(id), desk=$("workspace");
+let book,view="outline",section="",source="",db=null,rev=0,busy=false,conflict=false,volatile=false,filter="",example=false;
+const btn=(label,action,key="",klass="",disabled=false)=>'<button type="button" data-do="'+action+'" data-key="'+e(key)+'" class="'+klass+'" '+(disabled?"disabled":"")+'>'+e(label)+'</button>';
+const status=(s,err=false)=>{$("notice").textContent=s;$("notice").className=err?"error":"";};
+const tag=(s)=>'<span class="state '+e(s)+'">'+e(s)+'</span>';
+function newdb(){return new Promise((resolve,reject)=>{const r=indexedDB.open("gatherleaf-editions-v1",1);r.onupgradeneeded=()=>r.result.createObjectStore("desk");r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onblocked=()=>reject(Error("Local store blocked."));});}
+function get(db){return new Promise((resolve,reject)=>{const r=db.transaction("desk").objectStore("desk").get("active");r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
+function persist(next,sample){if(!db)return Promise.resolve();return new Promise((resolve,reject)=>{
+  const t=db.transaction("desk","readwrite"),store=t.objectStore("desk"),r=store.get("active");let clash=false;
+  r.onsuccess=()=>{if((r.result?.revision||0)!==rev){clash=true;t.abort();}else store.put({revision:rev+1,book:next,example:sample},"active");};
+  t.oncomplete=()=>{rev++;resolve();};t.onabort=()=>{if(clash)conflict=true;reject(Error(clash?"Another tab saved a newer edition. Download this copy, then reload.":"Local save failed. Download the file before closing."));};
+});}
+async function replace(next,sample=false){if(busy)throw Error("A save is in progress.");if(conflict)throw Error("Download your copy and reload to avoid overwriting newer changes.");busy=true;try{G.validate(next);await persist(next,sample);book=next;example=sample;}finally{busy=false;}}
+async function change(a){await replace(G.apply(book,a),example);}
+function savefile(name,content,type){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement("a");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);}
+async function fileText(file,max){if(!file)throw Error("Choose a file first.");if(file.size>max)throw Error("File is too large.");try{return new TextDecoder("utf-8",{fatal:true}).decode(await file.arrayBuffer());}catch{throw Error("Save this file as UTF-8 text first.");}}
+function openModal(title,html){$("dialogTitle").textContent=title;$("dialogBody").innerHTML=html;if(!$("dialog").open)$("dialog").showModal();}
+function close(){if($("dialog").open)$("dialog").close();}
+function choices(){if(!book.outline.some(r=>G.ref(r)===section))section=book.outline[0]?G.ref(book.outline[0]):"";if(!book.sources.some(s=>s.id===source))source=book.sources[0]?.id||"";}
+function layout(rail,page){return '<div class="spread"><aside class="rail">'+rail+'</aside><article class="paper">'+page+'</article></div>';}
+function render(){
+  choices();$("title").textContent=book.title;$("eyebrow").textContent=example?"EXAMPLE / WORKING EDITION":"WORKING EDITION";
+  $("summary").textContent=book.outline.length+" sections · "+book.sources.length+" sources";
+  $("saveState").textContent=conflict?"Another tab has newer edits":volatile?"Memory only · save a file":rev?"Saved on this device":"Built-in example · not yet saved";
+  ["outline","sources","review","export"].forEach(v=>{const b=$(v+"Tab");if(v===view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");});
+  const issues=G.assess(book);let html="";
+  if(view==="outline"){
+    const rail='<div class="railhead"><h3>Document order</h3>'+btn("Add sections","sources")+'</div><ol>'+book.outline.map((r,i)=>'<li><button class="pick" data-do="pick" data-key="'+e(G.ref(r))+'" aria-current="'+(section===G.ref(r))+'"><span class="num">'+String(i+1).padStart(2,"0")+'</span><span>'+e(r.accepted.title)+'<small>'+e(r.source)+' / '+tag(G.state(book,r))+'</small></span></button></li>').join("")+'</ol>';
+    if(!section)html=layout(rail,'<span class="folio">EMPTY OUTLINE</span><h2>Start with a source</h2><p class="hint">Import a Markdown or plain-text file, then choose the sections this edition needs.</p>'+btn("Open sources","sources","","primary"));
+    else{const r=G.row(book,section),i=book.outline.indexOf(r),s=G.state(book,r);
+      html=layout(rail,'<span class="folio">SECTION '+String(i+1).padStart(2,"0")+' / ACCEPTED TEXT</span><h2>'+e(r.accepted.title)+'</h2><div class="refline">'+e(G.src(book,r.source).name)+' · '+e("[["+section+"]]")+'</div><hr><div class="reading">'+(r.accepted.body?G.sectionHTML(book,r):"<em>No body text.</em>")+'</div><div class="rowtools">'+btn("Move up","up","","",i===0)+btn("Move down","down","","",i===book.outline.length-1)+btn("Review section","detail")+btn("Remove from outline","remove","","link")+'</div>');}}
+  if(view==="sources"){
+    const list=book.sources.map(s=>'<li><button class="pick" data-do="src" data-key="'+e(s.id)+'" aria-current="'+(source===s.id)+'"><span>'+e(s.name)+'<small>'+e(s.id)+' · '+s.sections.length+' sections</small></span></button></li>').join("");
+    const rail='<div class="railhead"><h3>Source library</h3>'+btn("Import file","import")+'</div><ol>'+list+'</ol>';
+    if(!source)html=layout(rail,'<span class="folio">SOURCE LIBRARY</span><h2>No source files yet</h2><p class="hint">Import a local file to inspect its sections. Nothing is uploaded.</p>'+btn("Import first source","import","","primary"));
+    else{const s=G.src(book,source);html=layout(rail,'<span class="folio">SOURCE / '+e(s.id)+'</span><div class="sectionhead"><h2>'+e(s.name)+'</h2>'+btn("Refresh from file","refresh")+'</div><p class="hint">'+(s.level?"Split at H"+s.level+" headings.":"Stored as one section.")+' Refreshing never silently replaces the accepted edition.</p><label for="filter">Find a section</label><input type="text" id="filter" value="'+e(filter)+'"><div id="sourceRows"></div>');}}
+  if(view==="review"){const rail='<div class="railhead"><h3>Review queue</h3><span>'+issues.length+' open</span></div><ol>'+issues.map((x,i)=>'<li>'+btn((i+1)+'. '+(x.ref||"Edition")+" · "+x.type,x.ref?"detail":"sources",x.ref||"","pick")+'</li>').join("")+'</ol>';
+    const r=book.outline.find(x=>G.ref(x)===section);
+    let pg='<span class="folio">REVIEW DESK</span><h2>'+(!r?"No sections to review":e(r.accepted.title))+'</h2>';
+    if(r){const s=G.state(book,r),c=G.current(book,r);pg+='<p class="refline">'+e(section)+' · '+tag(s)+'</p>';
+      if(s==="changed"){pg+='<h3 class="reviewtitle">Accepted vs. current source</h3><div class="diff">'+G.diff(r.accepted.title+"\n"+r.accepted.body,c.title+"\n"+c.body).map(x=>'<div class="'+x.op+'">'+e(({add:"+ ",remove:"− ",same:"  "})[x.op]+x.line)+'</div>').join("")+'</div>'+btn("Accept source revision","accept","","primary")+' '+btn("Keep pinned copy","pin");}
+      else if(s==="missing")pg+='<p class="hint alert">This section is absent from the latest source. Its accepted text has been retained. Pin it deliberately or remove it.</p>'+btn("Pin accepted copy","pin")+" "+btn("Remove from outline","remove");
+      else if(s==="pinned")pg+='<p class="hint">This edition deliberately uses a frozen snapshot.</p>'+btn("Resume tracking source","unpin");
+      else pg+='<p class="hint">The accepted text matches the current source.</p>';
+      const links=issues.filter(x=>x.ref===section&&x.type==="link");if(links.length)pg+='<hr><h3>Unresolved references</h3>'+links.map(x=>'<p class="alert">'+e(x.message)+'</p>').join("")+btn("Find target in sources","sources");
+      pg+='<hr><h3>Review checklist</h3>'+r.notes.map((n,i)=>'<div class="note"><input id="note-'+i+'" type="checkbox" data-do="toggle" data-key="'+i+'" '+(n.done?"checked":"")+'><label for="note-'+i+'" class="'+(n.done?"done":"")+'">'+e(n.text)+'</label></div>').join("")+'<form id="noteForm"><label for="noteText">New review item</label><textarea id="noteText" rows="2" maxlength="2000" required></textarea><div>'+btn("Add review item","note")+'</div></form>';
+    }html=layout(rail,pg);}
+  if(view==="export"){
+    const rail='<div class="railhead"><h3>Edition checks</h3></div>'+(issues.length?issues.map(x=>'<div class="indexline">'+btn(x.ref||"Edition",x.ref?"detail":"sources",x.ref||"","link")+'<small class="muted">'+e(x.message)+'</small></div>').join(""):'<p class="hint">All sections are current or explicitly pinned. No open notes or broken internal references.</p>');
+    html=layout(rail,'<span class="folio">OUTPUT / READER PROOF</span><h2>'+e(book.title)+'</h2><p class="hint">'+(issues.length?'Draft only: resolve '+issues.length+' review item(s) to release a final document.':'Ready to export. Open the HTML file in a browser to print or save as PDF.')+'</p><div class="controls">'+btn("Download print HTML","html","","primary",issues.length>0)+btn("Download Markdown","md","","",issues.length>0)+btn("Save workspace","backup")+'</div><iframe title="Draft document proof" sandbox class="proof" id="proof"></iframe>');}
+  desk.innerHTML=html;if(view==="sources"&&source)sourceRows();if(view==="export")$("proof").srcdoc=G.render(book,"html",true);
+}
+function sourceRows(){const s=G.src(book,source),inOutline=new Set(book.outline.map(G.ref));const rows=s.sections.filter(b=>(b.title+" "+b.key).toLowerCase().includes(filter.toLowerCase()));
+  $("sourceRows").innerHTML=rows.length?rows.map(b=>{const inc=inOutline.has(s.id+"/"+b.key);return '<div class="itemline"><div class="text"><b>'+e(b.title)+'</b><small class="muted">'+e(b.key)+'</small></div>'+btn(inc?"In outline":"Add to outline","add",b.key,"",inc)+'</div>';}).join(""):"<p class='empty'>No matching sections. Clear the search to see all.</p>";}
+function fileDialog(){openModal("Workspace files",'<p class="hint">Your sources, accepted snapshots, outline and notes travel together in one file. Save a copy before switching editions.</p><div class="controls">'+btn("Download workspace","backup","","primary")+btn("Rename edition","rename")+btn("New edition","new")+'</div><hr><label for="workspaceFile">Open workspace from disk</label><input type="file" id="workspaceFile" accept=".json,.gatherleaf"><p class="filehelp">Opening a file replaces the active local edition.</p>'+btn("Replace with selected file","restore")+'<hr>'+btn("Load working example","example"));}
+function sourceDialog(refresh){const s=refresh?G.src(book,source):null;openModal(refresh?"Refresh "+s.name:"Import a source",'<p class="hint">'+(s?"Use a revised copy of the same source. Stable heading keys keep approved text tied to the right section.":"Choose a UTF-8 Markdown or text file. Add {#stable-key} to headings that may be renamed.")+'</p><label for="sourceFile">Source file</label><input id="sourceFile" type="file" accept=".md,.markdown,.txt,text/plain">'+(s?"":'<label for="sourceID">Stable source key</label><input type="text" id="sourceID" placeholder="e.g. team-guide" maxlength="64"><label for="level">Section boundaries</label><select id="level"><option value="2">H2 / ## Section</option><option value="1">H1 / # Section</option><option value="3">H3 / ### Section</option><option value="0">Whole file</option></select>')+'<div class="rowtools">'+btn(s?"Review refreshed source":"Import source",s?"commitRefresh":"commitImport","","primary")+'</div>');}
+function matchingButtons(el){
+  return [...desk.querySelectorAll("button[data-do]")].filter(b=>b.dataset.do===el.dataset.do&&b.dataset.key===el.dataset.key);
+}
+function go(v,el){
+  const active=el&&desk.contains(el)&&document.activeElement===el;
+  const changed=v!==view;
+  const keyboard=active&&el.matches(":focus-visible");
+  // Duplicate review items can point to the same section. Preserve the
+  // exact occurrence, not just its reference, when rebuilding the queue.
+  const occurrence=active&&!changed?matchingButtons(el).indexOf(el):-1;
+  const railScroll=occurrence>=0?el.closest(".rail ol")?.scrollTop:null;
+  view=v;render();
+  if(!active)return;
+  if(!changed&&occurrence>=0){
+    const replacement=matchingButtons(el)[occurrence];
+    if(replacement&&!replacement.disabled){
+      const rail=replacement.closest(".rail ol");
+      if(rail&&railScroll!=null)rail.scrollTop=railScroll;
+      replacement.focus({preventScroll:!keyboard});return;
+    }
+  }
+  // Only keyboard-driven navigation to a different view needs to land at
+  // the new content. Pointer navigation should not jump or scroll the page.
+  if(changed&&keyboard){
+    const heading=desk.querySelector(".paper h2");
+    if(heading){heading.tabIndex=-1;heading.focus();return;}
+  }
+  if(!changed&&keyboard)desk.focus({preventScroll:true});
+}
+function confirmDialog(title,text,action){openModal(title,'<p class="hint">'+e(text)+'</p><div class="rowtools">'+btn("Cancel","close")+btn(title,action,"","primary")+'</div>');}
+async function act(action,k,el){status("");let msg="",focusAfter="";
+  if(action==="files")return fileDialog();if(action==="close")return close();if(action==="import"||action==="refresh")return sourceDialog(action==="refresh");
+  if(action==="backup"){savefile((G.slug(book.title)||"edition")+".gatherleaf.json",JSON.stringify(book,null,2)+"\n","application/json");status("Workspace download prepared.");return;}
+  if(action==="restore"){const next=G.validate(JSON.parse(await fileText($("workspaceFile").files[0],G.limits.bytes*4)));await replace(next);section="";source="";filter="";close();go("outline");status("Workspace opened.");return;}
+  if(action==="example")return confirmDialog("Load example","Replace the active local edition with the example? Download a workspace copy first if needed.","doExample");
+  if(action==="doExample"){await replace(gatherleafDemo(G),true);section="";source="";filter="";close();go("outline");return;}
+  if(action==="new"||action==="rename")return openModal(action==="new"?"Create an edition":"Rename edition",'<label for="newTitle">Edition title</label><input type="text" id="newTitle" maxlength="180" value="'+e(action==="new"?"":book.title)+'">'+(action==="new"?'<p class="hint">Creating a new edition replaces the active workspace. Download the current file first to keep it.</p>':'')+'<div class="rowtools">'+btn(action==="new"?"Create new edition":"Save title",action==="new"?"doNew":"doRename","","primary")+'</div>');
+  if(action==="doNew"||action==="doRename"){const value=$("newTitle").value;if(action==="doNew"){await replace(G.workspace(value));source="";section="";filter="";}else await change({type:"title",value});close();go("outline");return;}
+  if(action==="commitImport"||action==="commitRefresh"){const f=$("sourceFile").files[0],raw=await fileText(f,4*G.limits.chars);const add=action==="commitImport";const id=add?$("sourceID").value.trim():source;await change(add?{type:"import",id,name:f.name,level:+$("level").value,raw}:{type:"refresh",id,raw});source=id;filter="";close();go("sources");status(add?"Source imported. Choose sections to include.":"Source refreshed. Accepted text is unchanged until reviewed.");return;}
+  if(["sources","outline","review","export"].includes(action)){if(action==="review")section=G.assess(book).find(x=>x.ref)?.ref||section;return go(action,el);}
+  if(action==="pick"){section=k;return go("outline",el);}
+  if(action==="detail"){section=k||section;return go("review",el);}
+  if(action==="src"){source=k;filter="";return go("sources",el);}
+  if(action==="remove")return confirmDialog("Remove section","Remove this section and its review notes from the edition? The source library remains unchanged.","confirmRemove");
+  if(action==="confirmRemove"){await change({type:"remove",ref:section});close();msg="Section removed from outline.";}
+  if(action==="up"||action==="down"){await change({type:"move",ref:section,to:book.outline.indexOf(G.row(book,section))+(action==="up"?-1:1)});msg="Section order saved.";}
+  if(action==="add"){await change({type:"add",id:source,keys:[k]});msg="Added to document order.";}
+  if(["accept","pin","unpin"].includes(action)){await change({type:action,ref:section});msg="Review decision saved.";}
+  if(action==="note"){await change({type:"note",ref:section,text:$("noteText").value});msg="Review item added.";focusAfter="noteText";}
+  if(action==="toggle"){await change({type:"toggle",ref:section,index:+k});msg="Review item updated.";focusAfter="note-"+k;}
+  if(action==="html"||action==="md"){savefile((G.slug(book.title)||"edition")+"."+action,G.render(book,action),action==="html"?"text/html":"text/markdown");status("Final edition download prepared.");return;}
+  render();if(focusAfter)$(focusAfter)?.focus();else if(el?.dataset.do){const found=[...desk.querySelectorAll("[data-do]")].find(b=>b.dataset.do===el.dataset.do&&b.dataset.key===k&&!b.disabled);(found||desk).focus();}if(msg)status(msg);
+}
+function run(a,k,el){act(a,k,el).catch(err=>{const m=err?.message||"Operation failed.";status(m,true);if($("dialog").open){let p=$("dialogError");if(!p){p=document.createElement("p");p.id="dialogError";p.className="alert";p.setAttribute("role","alert");$("dialogBody").append(p);}p.textContent=m;}if(conflict)$("saveState").textContent="Conflict: download this copy, then reload.";});}
+document.addEventListener("click",ev=>{const link=ev.target.closest(".reading a[href]");if(link){const row=book.outline.find(r=>"#"+G.anchor(G.ref(r))===link.getAttribute("href"));if(row){ev.preventDefault();section=G.ref(row);go("outline");desk.focus();return;}}const b=ev.target.closest("[data-do]");if(b)run(b.dataset.do,b.dataset.key||"",b);});
+document.addEventListener("submit",ev=>{if(ev.target.id==="noteForm"){ev.preventDefault();run("note","",ev.target);}});
+document.addEventListener("input",ev=>{if(ev.target.id==="filter"){filter=ev.target.value;sourceRows();}});
+document.addEventListener("change",ev=>{if(ev.target.id==="sourceFile"&&$("sourceID")&&!$("sourceID").value)$("sourceID").value=G.slug(ev.target.files[0]?.name?.replace(/\.[^.]+$/,"")||"");});
+$("files").onclick=()=>run("files","");["outline","sources","review","export"].forEach(v=>$(v+"Tab").onclick=()=>run(v,""));
+(async()=>{let found;try{db=await newdb();found=await get(db);}catch{volatile=true;db=null;}if(found){try{book=G.validate(found.book);rev=found.revision;example=found.example===true;}catch{conflict=true;status("Local edition could not be decoded; it was not overwritten. Open a saved workspace in a fresh browser profile.",true);}}
+  if(!book){book=gatherleafDemo(G);example=true;}render();if(volatile)status("Browser storage is unavailable. Download a workspace file before you close this tab.");})().catch(err=>status(err.message,true));
+})();
+</script></body></html>

@@ -1,0 +1,77 @@
+{
+  "format": "gatherleaf/1",
+  "title": "First-week field guide",
+  "sources": [
+    {
+      "id": "team",
+      "name": "working-agreement.md",
+      "level": 2,
+      "sections": [
+        {
+          "key": "start",
+          "title": "Start here",
+          "body": "Your first week is for learning how the team works. Pick one small task, find a reviewer, and ship it together.\n\n- Pair with the person on support rotation.\n- Keep a short record of the decisions you make.\n- See [[release/checklist]] before handing work over."
+        },
+        {
+          "key": "review",
+          "title": "Ask for a review",
+          "body": "Send a short summary with the checks you ran. Ask the reviewer to try the same workflow from a clean checkout."
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "name": "release-practice.md",
+      "level": 2,
+      "sections": [
+        {
+          "key": "checklist",
+          "title": "Before handoff",
+          "body": "Run the checks from a clean checkout. Include the observed result and anything you could not verify.\n\n- Rebuild the sample.\n- Open it as a new user.\n- Hand the reviewer the exact artifact."
+        },
+        {
+          "key": "backout",
+          "title": "Backout",
+          "body": "Keep the previous known-good package until the replacement passes a clean install."
+        }
+      ]
+    }
+  ],
+  "outline": [
+    {
+      "source": "team",
+      "key": "start",
+      "accepted": {
+        "title": "Start here",
+        "body": "Your first week is for learning how the team works. Pick one small task, find a reviewer, and ship it together.\n\n- Pair with the person on support rotation.\n- Keep a short record of the decisions you make.\n- See [[release/checklist]] before handing work over."
+      },
+      "frozen": false,
+      "notes": []
+    },
+    {
+      "source": "team",
+      "key": "review",
+      "accepted": {
+        "title": "Ask for a review",
+        "body": "Send a short summary and ask a reviewer to look at the complete change."
+      },
+      "frozen": false,
+      "notes": [
+        {
+          "text": "Confirm that the review instructions match the new handoff practice.",
+          "done": false
+        }
+      ]
+    },
+    {
+      "source": "release",
+      "key": "checklist",
+      "accepted": {
+        "title": "Before handoff",
+        "body": "Run the checks from a clean checkout. Include the observed result and anything you could not verify.\n\n- Rebuild the sample.\n- Open it as a new user.\n- Hand the reviewer the exact artifact."
+      },
+      "frozen": false,
+      "notes": []
+    }
+  ]
+}
