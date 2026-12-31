@@ -56,7 +56,35 @@ function sourceRows(){const s=G.src(book,source),inOutline=new Set(book.outline.
   $("sourceRows").innerHTML=rows.length?rows.map(b=>{const inc=inOutline.has(s.id+"/"+b.key);return '<div class="itemline"><div class="text"><b>'+e(b.title)+'</b><small class="muted">'+e(b.key)+'</small></div>'+btn(inc?"In outline":"Add to outline","add",b.key,"",inc)+'</div>';}).join(""):"<p class='empty'>No matching sections. Clear the search to see all.</p>";}
 function fileDialog(){openModal("Workspace files",'<p class="hint">Your sources, accepted snapshots, outline and notes travel together in one file. Save a copy before switching editions.</p><div class="controls">'+btn("Download workspace","backup","","primary")+btn("Rename edition","rename")+btn("New edition","new")+'</div><hr><label for="workspaceFile">Open workspace from disk</label><input type="file" id="workspaceFile" accept=".json,.gatherleaf"><p class="filehelp">Opening a file replaces the active local edition.</p>'+btn("Replace with selected file","restore")+'<hr>'+btn("Load working example","example"));}
 function sourceDialog(refresh){const s=refresh?G.src(book,source):null;openModal(refresh?"Refresh "+s.name:"Import a source",'<p class="hint">'+(s?"Use a revised copy of the same source. Stable heading keys keep approved text tied to the right section.":"Choose a UTF-8 Markdown or text file. Add {#stable-key} to headings that may be renamed.")+'</p><label for="sourceFile">Source file</label><input id="sourceFile" type="file" accept=".md,.markdown,.txt,text/plain">'+(s?"":'<label for="sourceID">Stable source key</label><input type="text" id="sourceID" placeholder="e.g. team-guide" maxlength="64"><label for="level">Section boundaries</label><select id="level"><option value="2">H2 / ## Section</option><option value="1">H1 / # Section</option><option value="3">H3 / ### Section</option><option value="0">Whole file</option></select>')+'<div class="rowtools">'+btn(s?"Review refreshed source":"Import source",s?"commitRefresh":"commitImport","","primary")+'</div>');}
-function go(v){view=v;render();}
+function matchingButtons(el){
+  return [...desk.querySelectorAll("button[data-do]")].filter(b=>b.dataset.do===el.dataset.do&&b.dataset.key===el.dataset.key);
+}
+function go(v,el){
+  const active=el&&desk.contains(el)&&document.activeElement===el;
+  const changed=v!==view;
+  const keyboard=active&&el.matches(":focus-visible");
+  // Duplicate review items can point to the same section. Preserve the
+  // exact occurrence, not just its reference, when rebuilding the queue.
+  const occurrence=active&&!changed?matchingButtons(el).indexOf(el):-1;
+  const railScroll=occurrence>=0?el.closest(".rail ol")?.scrollTop:null;
+  view=v;render();
+  if(!active)return;
+  if(!changed&&occurrence>=0){
+    const replacement=matchingButtons(el)[occurrence];
+    if(replacement&&!replacement.disabled){
+      const rail=replacement.closest(".rail ol");
+      if(rail&&railScroll!=null)rail.scrollTop=railScroll;
+      replacement.focus({preventScroll:!keyboard});return;
+    }
+  }
+  // Only keyboard-driven navigation to a different view needs to land at
+  // the new content. Pointer navigation should not jump or scroll the page.
+  if(changed&&keyboard){
+    const heading=desk.querySelector(".paper h2");
+    if(heading){heading.tabIndex=-1;heading.focus();return;}
+  }
+  if(!changed&&keyboard)desk.focus({preventScroll:true});
+}
 function confirmDialog(title,text,action){openModal(title,'<p class="hint">'+e(text)+'</p><div class="rowtools">'+btn("Cancel","close")+btn(title,action,"","primary")+'</div>');}
 async function act(action,k,el){status("");let msg="",focusAfter="";
   if(action==="files")return fileDialog();if(action==="close")return close();if(action==="import"||action==="refresh")return sourceDialog(action==="refresh");
@@ -67,8 +95,10 @@ async function act(action,k,el){status("");let msg="",focusAfter="";
   if(action==="new"||action==="rename")return openModal(action==="new"?"Create an edition":"Rename edition",'<label for="newTitle">Edition title</label><input type="text" id="newTitle" maxlength="180" value="'+e(action==="new"?"":book.title)+'">'+(action==="new"?'<p class="hint">Creating a new edition replaces the active workspace. Download the current file first to keep it.</p>':'')+'<div class="rowtools">'+btn(action==="new"?"Create new edition":"Save title",action==="new"?"doNew":"doRename","","primary")+'</div>');
   if(action==="doNew"||action==="doRename"){const value=$("newTitle").value;if(action==="doNew"){await replace(G.workspace(value));source="";section="";filter="";}else await change({type:"title",value});close();go("outline");return;}
   if(action==="commitImport"||action==="commitRefresh"){const f=$("sourceFile").files[0],raw=await fileText(f,4*G.limits.chars);const add=action==="commitImport";const id=add?$("sourceID").value.trim():source;await change(add?{type:"import",id,name:f.name,level:+$("level").value,raw}:{type:"refresh",id,raw});source=id;filter="";close();go("sources");status(add?"Source imported. Choose sections to include.":"Source refreshed. Accepted text is unchanged until reviewed.");return;}
-  if(["sources","outline","review","export"].includes(action)){if(action==="review")section=G.assess(book).find(x=>x.ref)?.ref||section;return go(action);}
-  if(action==="pick"){section=k;return go("outline");}if(action==="detail"){section=k||section;return go("review");}if(action==="src"){source=k;filter="";return go("sources");}
+  if(["sources","outline","review","export"].includes(action)){if(action==="review")section=G.assess(book).find(x=>x.ref)?.ref||section;return go(action,el);}
+  if(action==="pick"){section=k;return go("outline",el);}
+  if(action==="detail"){section=k||section;return go("review",el);}
+  if(action==="src"){source=k;filter="";return go("sources",el);}
   if(action==="remove")return confirmDialog("Remove section","Remove this section and its review notes from the edition? The source library remains unchanged.","confirmRemove");
   if(action==="confirmRemove"){await change({type:"remove",ref:section});close();msg="Section removed from outline.";}
   if(action==="up"||action==="down"){await change({type:"move",ref:section,to:book.outline.indexOf(G.row(book,section))+(action==="up"?-1:1)});msg="Section order saved.";}

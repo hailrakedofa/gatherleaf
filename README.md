@@ -53,6 +53,6 @@ node scripts/build.cjs
 node --test tests/*.test.cjs
 ```
 
-The build reproducibly inlines the four source assets into one offline file. On platforms without shell globbing use `node --test tests/core.test.cjs tests/cli.test.cjs`. Optional real Chromium UI suite: `python tests/browser.py` after installing Playwright and a browser, or set `CHROME_BIN` to an existing Chromium executable. Packaging requires only the Python standard library (`python scripts/package.py output.zip`).
+The build reproducibly inlines the four source assets into one offline file. On platforms without shell globbing use `node --test tests/core.test.cjs tests/cli.test.cjs`. Optional real Chromium UI suite: `python tests/browser.py` after installing Playwright and a browser, or set `CHROME_BIN` to an existing Chromium executable. For a source release, run `python scripts/package.py ../gatherleaf-source.zip` with a **new** filename outside the project. The ZIP contains only declared product files: working editions, reader exports and extra notes under `docs/` stay out. Edits *inside* a declared file are still included. The packager uses only the Python standard library. Check the release contract with `python tests/package.py` (also uses Node for the sample walkthrough).
 
 See [design and architecture](docs/design.md), [validation](docs/QA.md) and [roadmap](docs/roadmap.md). Original software and sample documents: MIT.
